@@ -1,0 +1,30 @@
+:root {
+    --font-heading: "Manrope", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    --primary: #203243;
+    --secondary: #506375;
+    --muted: #949fa8;
+    --light: #9ebedb;
+    --accent: #85c4ff;
+
+    --background: var(--primary);
+    --surface: var(--primary);
+    --surface-light: var(--secondary);
+
+    --text: var(--light);
+    --text-muted: var(--muted);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--font-body);
+}
